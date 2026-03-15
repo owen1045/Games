@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="MainGameController">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="30.0" layoutX="49.0" layoutY="248.0" stroke="#966f00" strokeType="INSIDE" strokeWidth="5.0" width="200.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="200.0" layoutX="49.0" layoutY="52.0" stroke="#966f00" strokeType="INSIDE" strokeWidth="5.0" width="30.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="30.0" layoutX="49.0" layoutY="52.0" stroke="#966e00" strokeType="INSIDE" strokeWidth="5.0" width="150.0" />
+      <Line endX="-12.0" endY="-9.0" layoutX="165.0" layoutY="120.0" startX="-12.0" startY="-38.0" />
+      <Circle fx:id="head" fill="WHITE" layoutX="153.0" layoutY="127.0" radius="15.0" stroke="BLACK" strokeType="INSIDE" visible="false" />
+      <Line fx:id="rightarm" endX="3.0" endY="-4.0" layoutX="180.0" layoutY="164.0" startX="-27.0" startY="-4.0" visible="false" />
+      <Line fx:id="leftarm" endX="-37.0" endY="-14.0" layoutX="190.0" layoutY="174.0" startX="-67.0" startY="-14.0" visible="false" />
+      <Line fx:id="leftleg" endX="-54.0" endY="36.0" layoutX="190.0" layoutY="178.0" startX="-37.5" startY="17.5" visible="false" />
+      <Line fx:id="body" endX="-37.0" endY="21.0" layoutX="190.0" layoutY="174.0" startX="-37.0" startY="-32.0" visible="false" />
+      <Line fx:id="rightleg" endX="-85.0" endY="13.0" layoutX="255.0" layoutY="200.0" startX="-101.79290771484375" startY="-4.0" visible="false" />
+      <Label layoutX="373.0" layoutY="14.0" text="Previous Guesses:" />
+      <Label fx:id="guesses" alignment="TOP_CENTER" layoutX="303.0" layoutY="31.0" prefHeight="25.0" prefWidth="232.0" />
+      <Label fx:id="word" alignment="CENTER" layoutX="100.0" layoutY="296.0" prefHeight="54.0" prefWidth="472.0">
+         <font>
+            <Font size="31.0" />
+         </font>
+      </Label>
+      <Label fx:id="guesstext" layoutX="339.0" layoutY="160.0" prefHeight="17.0" prefWidth="131.0" text="Guess a Letter or Word:" />
+      <TextField fx:id="text" layoutX="330.0" layoutY="192.0" onAction="#testGuess" />
+      <Button fx:id="button" layoutX="502.0" layoutY="192.0" mnemonicParsing="false" onAction="#testGuess" text="Guess" />
+      <Label fx:id="gameOverText" layoutX="289.0" layoutY="88.0" text="Game Over!" textFill="#d02424" visible="false">
+         <font>
+            <Font size="32.0" />
+         </font>
+      </Label>
+      <Button fx:id="playAgainButton" layoutX="479.0" layoutY="84.0" mnemonicParsing="false" onAction="#playAgain" prefHeight="25.0" prefWidth="78.0" text="Play Again" visible="false" />
+      <Button fx:id="quitGame" layoutX="479.0" layoutY="115.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#exitGame" prefHeight="25.0" prefWidth="78.0" text="Quit Game" visible="false" />
+   </children>
+</AnchorPane>
